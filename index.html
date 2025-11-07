@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COFFEEE ADIKS</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>COFFEEE ADIKS</h1>
+      <p>Stay Addicted. Stay Inspired. Stay Awake.</p>
+      <a href="#shop" class="btn">Shop Our Brews</a>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      <strong>COFFEEE ADIKS</strong> is more than a coffee shop—it’s a lifestyle.
+      Every bean we roast is chosen for flavor, ethics, and love. We celebrate the 
+      artistry of coffee through our blends, brews, and community.
+    </p>
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=80" alt="barista pouring coffee">
+  </section>
+
+  <!-- ☕ SHOP SECTION -->
+  <section class="shop" id="shop">
+    <h2>Shop Our Coffee & Merch</h2>
+    <div class="cart-display">
+      🛒 Cart: <span id="cart-count">0</span> items
+    </div>
+
+    <div class="shop-grid">
+      <!-- Product 1 -->
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1527168027773-0cc890c1d6e8?auto=format&fit=crop&w=600&q=80" alt="Arabica Beans">
+        <h3>Premium Arabica Beans</h3>
+        <p>$15.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=600&q=80" alt="Mug">
+        <h3>Signature Coffee Mug</h3>
+        <p>$12.50</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1622653051974-cdd57e3c7dbb?auto=format&fit=crop&w=600&q=80" alt="Drip Coffee Kit">
+        <h3>Drip Coffee Kit</h3>
+        <p>$29.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1587735243615-9a5e3f7dbe15?auto=format&fit=crop&w=600&q=80" alt="Reusable Cup">
+        <h3>Reusable Tumbler</h3>
+        <p>$18.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1588733107144-3a99f7b2e3ec?auto=format&fit=crop&w=600&q=80" alt="Iced Coffee Blend">
+        <h3>Iced Coffee Blend</h3>
+        <p>$17.50</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1612197527762-d09c1f4e2c29?auto=format&fit=crop&w=600&q=80" alt="Caramel Syrup">
+        <h3>Caramel Coffee Syrup</h3>
+        <p>$10.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1527168221554-5dfbbd55b9ae?auto=format&fit=crop&w=600&q=80" alt="Espresso Maker">
+        <h3>Mini Espresso Maker</h3>
+        <p>$65.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1561212044-0e36fda4396d?auto=format&fit=crop&w=600&q=80" alt="Hoodie">
+        <h3>COFFEEE ADIKS Hoodie</h3>
+        <p>$39.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Visit Us</h3>
+    <p>123 Bean Street, Brew City</p>
+    <p>📞 (555) 987-1234 | 📧 hello@coffeeeadiks.com</p>
+    <p>Follow us on 
+      <a href="#">Instagram</a> & 
+      <a href="#">Facebook</a>
+    </p>
+    <p class="copy">© 2025 COFFEEE ADIKS. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.add-to-cart');
+    const cartCount = document.getElementById('cart-count');
+    let count = 0;
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        count++;
+        cartCount.textContent = count;
+        btn.textContent = 'Added!';
+        btn.style.backgroundColor = '#6b3e26';
+        setTimeout(() => {
+          btn.textContent = 'Add to Cart';
+          btn.style.backgroundColor = '#b57b4a';
+        }, 1200);
+      });
+    });
+  </script>
+</body>
+</html>
